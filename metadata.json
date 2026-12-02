@@ -1,0 +1,6 @@
+{
+  "name": "The Black House",
+  "description": "Strength & Conditioning Gym in Tagore Nagar, Vikhroli East, Mumbai. Heavy free weights, Olympic lifting platforms, conditioning turf, and 1-on-1 coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

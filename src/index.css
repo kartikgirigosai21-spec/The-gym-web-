@@ -1,0 +1,202 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Brand & Accent Colors */
+  --color-crimson: #DC2626;
+  --color-on-crimson: #FFF6F5;
+  --color-whatsapp: #25D366;
+  --color-on-whatsapp: #0B1F11;
+
+  /* Light Palette Tokens */
+  --color-light-primary: #B70011;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #DC2626;
+  --color-light-on-primary-container: #FFF6F5;
+  --color-light-secondary: #A73831;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FD786C;
+  --color-light-on-secondary-container: #700F0F;
+  --color-light-tertiary: #005E8D;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #0078B2;
+  --color-light-on-tertiary-container: #F3F8FF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FCF8FB;
+  --color-light-on-background: #1B1B1D;
+  --color-light-surface: #FCF8FB;
+  --color-light-surface-dim: #DCD9DC;
+  --color-light-surface-bright: #FCF8FB;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F6F3F5;
+  --color-light-surface-container: #F0EDF0;
+  --color-light-surface-container-high: #EAE7EA;
+  --color-light-surface-container-highest: #E5E1E4;
+  --color-light-on-surface: #1B1B1D;
+  --color-light-surface-variant: #FFDAD6;
+  --color-light-on-surface-variant: #5C403C;
+  --color-light-outline: #916F6B;
+  --color-light-outline-variant: #E6BDB8;
+  --color-light-inverse-surface: #303032;
+  --color-light-inverse-on-surface: #F3F0F2;
+  --color-light-inverse-primary: #FFB4AB;
+
+  /* Dark Palette Tokens */
+  --color-dark-primary: #FFB4AB;
+  --color-dark-on-primary: #690005;
+  --color-dark-primary-container: #DC2626;
+  --color-dark-on-primary-container: #FFF6F5;
+  --color-dark-secondary: #FFB4AB;
+  --color-dark-on-secondary: #660709;
+  --color-dark-secondary-container: #89231E;
+  --color-dark-on-secondary-container: #FF9F94;
+  --color-dark-tertiary: #90CDFF;
+  --color-dark-on-tertiary: #003450;
+  --color-dark-tertiary-container: #0078B2;
+  --color-dark-on-tertiary-container: #F3F8FF;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #131315;
+  --color-dark-on-background: #E5E1E4;
+  --color-dark-surface: #131315;
+  --color-dark-surface-dim: #131315;
+  --color-dark-surface-bright: #39393B;
+  --color-dark-surface-container-lowest: #0E0E10;
+  --color-dark-surface-container-low: #1B1B1D;
+  --color-dark-surface-container: #201F21;
+  --color-dark-surface-container-high: #2A2A2C;
+  --color-dark-surface-container-highest: #353437;
+  --color-dark-on-surface: #E5E1E4;
+  --color-dark-surface-variant: #5C403C;
+  --color-dark-on-surface-variant: #E6BDB8;
+  --color-dark-outline: #AC8884;
+  --color-dark-outline-variant: #5C403C;
+  --color-dark-inverse-surface: #E5E1E4;
+  --color-dark-inverse-on-surface: #303032;
+  --color-dark-inverse-primary: #BF0715;
+
+  /* Border Radii */
+  --radius-sm: 2px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-full: 9999px;
+
+  /* Spacing & Gutter Tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 32px;
+
+  /* Font Families */
+  --font-display: "Oswald", sans-serif;
+  --font-headline: "Oswald", sans-serif;
+  --font-title: "Commissioner", sans-serif;
+  --font-body: "Commissioner", sans-serif;
+  --font-label: "Commissioner", sans-serif;
+  --font-mono: "Reddit Mono", monospace;
+
+  /* Font Scale */
+  --text-display-lg: 72px;
+  --text-display-lg--line-height: 74px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 36px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-display-md: 48px;
+  --text-display-md--line-height: 52px;
+  --text-display-md--letter-spacing: -0.25px;
+  --text-display-md--font-weight: 700;
+
+  --text-display-md-mobile: 28px;
+  --text-display-md-mobile--line-height: 32px;
+  --text-display-md-mobile--letter-spacing: 0px;
+  --text-display-md-mobile--font-weight: 700;
+
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 42px;
+  --text-headline-lg--letter-spacing: 0px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 26px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile--letter-spacing: 0px;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 30px;
+  --text-headline-md--letter-spacing: 0.25px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 26px;
+  --text-title-lg--letter-spacing: 0.5px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 26px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 22px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 18px;
+  --text-label-lg--letter-spacing: 1px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.5px;
+  --text-label-sm--font-weight: 500;
+
+  --text-mono-md: 14px;
+  --text-mono-md--line-height: 20px;
+  --text-mono-md--letter-spacing: 0px;
+  --text-mono-md--font-weight: 500;
+
+  /* Transition Durations & Curves */
+  --transition-duration-state-change: 120ms;
+  --transition-duration-surface-enter: 220ms;
+  --transition-duration-surface-exit: 150ms;
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+}
